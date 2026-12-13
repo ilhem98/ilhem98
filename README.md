@@ -153,7 +153,7 @@
 
 <p align="center">
   <img
-    src="https://ilhem-streak-stats.vercel.app/?user=ilhem98&theme=radical"
+    src="https://ilhem-streak-stats.vercel.app/?user=ilhem98&theme=radical&v=2"
     alt="Ilhem's GitHub Streak"
   />
 </p>
